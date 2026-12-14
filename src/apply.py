@@ -22,7 +22,7 @@ def main():
         "resume": "https://drive.google.com/file/d/1-npM24N-7qAsWgJC2VUHyUDApToKLFN7/view",
         "location": "Kingston, NY",
         "linkedin": "https://www.linkedin.com/in/briankrainer/",
-        "codeLink": "",
+        "codeLink": "https://github.com/bkrainer/howgood/blob/main/src/apply.py",
         "yearsPython": 5,
         "yearsDjango": 0, # Many years of experience with other web frameworks + highly capable of learning new tech.
     }
