@@ -20,11 +20,10 @@ def main():
         "name": "Brian Krainer",
         "email": "bkrainer731@gmail.com",
         "resume": "https://drive.google.com/file/d/1-npM24N-7qAsWgJC2VUHyUDApToKLFN7/view",
-        "location": "Kingston, NY",
+        "location": "Kingston, NY, USA",
         "linkedin": "https://www.linkedin.com/in/briankrainer/",
         "codeLink": "https://github.com/bkrainer/howgood/blob/main/src/apply.py",
         "yearsPython": 5,
-        "yearsDjango": 0,
         "notes": "While I haven't worked with Django in a production environment, I have 10+ years of professional experience with other web frameworks, and I'm highly capable of learning new tech!"
     }
 
