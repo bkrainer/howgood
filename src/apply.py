@@ -17,14 +17,14 @@ def main():
         raise SystemExit("Missing HOWGOOD_APPLY_SECRET (set it in .env or the environment)")
 
     payload = {
-        "name": "",
-        "email": "",
-        "resume": "",       # URL to your resume
-        "location": "",     # e.g. "New York, NY"
-        "linkedin": "",
-        "codeLink": "",     # URL to the repo/gist containing THIS script
-        "yearsPython": 0,
-        "yearsDjango": 0,
+        "name": "Brian Krainer",
+        "email": "bkrainer731@gmail.com",
+        "resume": "https://drive.google.com/file/d/1-npM24N-7qAsWgJC2VUHyUDApToKLFN7/view",
+        "location": "Kingston, NY",
+        "linkedin": "https://www.linkedin.com/in/briankrainer/",
+        "codeLink": "",
+        "yearsPython": 5,
+        "yearsDjango": 0, # Many years of experience with other web frameworks + highly capable of learning new tech.
     }
 
     body = json.dumps(payload)
